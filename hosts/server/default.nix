@@ -11,6 +11,7 @@
     ./minecraft.nix
     ./ntfy.nix
     ./cloudflared.nix
+    ./openbot.nix
     ../../modules/nixos/intel-graphics.nix
     ../../modules/nixos/ssh.nix
   ];
